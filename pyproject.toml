@@ -54,7 +54,7 @@ exclude = [
 dev = [
   "mypy>=1.10",
   "pytest>=8",
-  "ruff>=0.5",
+  "ruff>=0.15.15",
 ]
 
 [tool.pytest.ini_options]
