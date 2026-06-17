@@ -53,7 +53,7 @@ exclude = [
 [dependency-groups]
 dev = [
   "mypy>=1.10",
-  "pytest>=8",
+  "pytest>=9.1.0",
   "ruff>=0.5",
 ]
 
